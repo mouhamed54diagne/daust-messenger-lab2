@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "DAUST Messenger Lab 2",
+    "slug": "daust-messenger-lab2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
